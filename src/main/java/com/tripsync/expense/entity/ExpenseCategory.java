@@ -1,4 +1,4 @@
-package com.tripsync.expenses.entity;
+package com.tripsync.expense.entity;
 
 public enum ExpenseCategory {
     ACCOMMODATION,

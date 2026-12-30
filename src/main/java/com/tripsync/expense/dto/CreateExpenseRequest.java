@@ -1,4 +1,4 @@
-package com.tripsync.expenses.dto;
+package com.tripsync.expense.dto;
 
 
 import jakarta.validation.Valid;
@@ -8,7 +8,7 @@ import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.util.List;
 
-import com.tripsync.expenses.entity.ExpenseCategory;
+import com.tripsync.expense.entity.ExpenseCategory;
 
 public record CreateExpenseRequest(
         @NotBlank

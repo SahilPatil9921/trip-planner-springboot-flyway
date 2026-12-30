@@ -1,4 +1,4 @@
-package com.tripsync.expenses.entity;
+package com.tripsync.expense.entity;
 
 import com.tripsync.common.entity.BaseEntity;
 import com.tripsync.user.entity.User;

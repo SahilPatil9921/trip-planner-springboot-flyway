@@ -1,8 +1,8 @@
-package com.tripsync.expenses.repository;
+package com.tripsync.expense.repository;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 
-import com.tripsync.expenses.entity.Expense;
+import com.tripsync.expense.entity.Expense;
 
 import java.util.List;
 import java.util.Optional;

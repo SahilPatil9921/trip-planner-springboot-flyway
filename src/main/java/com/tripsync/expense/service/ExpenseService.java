@@ -1,11 +1,5 @@
-package com.tripsync.expenses.service;
+package com.tripsync.expense.service;
 
-
-
-import com.tripsync.expenses.dto.CreateExpenseRequest;
-import com.tripsync.expenses.dto.ExpenseSplitRequest;
-import com.tripsync.expenses.entity.Expense;
-import com.tripsync.expenses.entity.ExpenseSplit;
 import com.tripsync.trip.entity.Trip;
 import com.tripsync.trip.repository.TripMemberRepository;
 import com.tripsync.trip.repository.TripRepository;
